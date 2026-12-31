@@ -18,7 +18,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.FragmentManager;
 
-import com.google.android.material.dialog.MaterialAlertDialogBuilder;
+import app.cosmic.pages.GlassDialogBuilder;
 
 /**
  * Display a message with a dismiss putton, and optionally a second button.
@@ -95,7 +95,7 @@ public class AlertDialogFragment extends DialogFragment implements DialogInterfa
     @Override
     public Dialog onCreateDialog(Bundle savedInstanceState) {
         final Bundle args = getArguments() == null ? Bundle.EMPTY : getArguments();
-        final MaterialAlertDialogBuilder builder = new MaterialAlertDialogBuilder(getActivity());
+        final GlassDialogBuilder builder = new GlassDialogBuilder(getActivity());
 
         final LayoutInflater inflater = LayoutInflater.from(builder.getContext());
         final TextView messageView = (TextView) inflater.inflate(
