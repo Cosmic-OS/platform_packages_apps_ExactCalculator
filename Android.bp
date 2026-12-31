@@ -12,7 +12,7 @@ android_app {
 
     resource_dirs: ["res"],
 
-    sdk_version: "35",
+    sdk_version: "system_current",
 
     overrides: ["Calculator"],
 
@@ -30,6 +30,7 @@ android_app {
         "androidx.gridlayout_gridlayout",
         "androidx.webkit_webkit",
         "com.google.android.material_material",
+        "cosmicpageslib",
         "ExactCalculator_com.hp_crcalc",
         "kotlin-stdlib",
     ],

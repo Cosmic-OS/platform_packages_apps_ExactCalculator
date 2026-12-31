@@ -14,5 +14,6 @@ public class CalculatorApplication extends Application {
     public void onCreate() {
         super.onCreate();
         DynamicColors.applyToActivitiesIfAvailable(this);
+        CalculatorLook.install(this);
     }
 }
