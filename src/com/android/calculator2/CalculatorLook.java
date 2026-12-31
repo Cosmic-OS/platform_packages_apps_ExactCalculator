@@ -82,7 +82,7 @@ final class CalculatorLook implements PageBook {
                 : isDigit ? GlassKind.CARD : GlassKind.CHIP);
         AppLook.wear(dresser, key, () -> {
             final int ink = isEquals ? AppLook.onAccent(dresser)
-                    : isDigit ? AppLook.cardInk(key) : AppLook.accent(dresser);
+                    : isDigit ? AppLook.cardInk(key) : AppLook.cardAccent(dresser, key);
             key.setTypeface(AppLook.typeface(dresser, key));
             key.setTextColor(ink);
             key.setIconTint(ColorStateList.valueOf(ink));
