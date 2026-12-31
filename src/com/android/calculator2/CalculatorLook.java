@@ -78,12 +78,11 @@ final class CalculatorLook implements PageBook {
             });
             return;
         }
-        AppLook.glass(dresser, key, KEY, isEquals ? GlassKind.CHOSEN
-                : isDigit ? GlassKind.CARD : GlassKind.CHIP);
+        AppLook.glass(dresser, key, KEY, isEquals ? GlassKind.CHOSEN : GlassKind.CARD);
         AppLook.wear(dresser, key, () -> {
             final int ink = isEquals ? AppLook.onAccent(dresser)
                     : isDigit ? AppLook.cardInk(key) : AppLook.cardAccent(dresser, key);
-            key.setTypeface(AppLook.typeface(dresser, key));
+            key.setTypeface(AppLook.keyface(dresser, key));
             key.setTextColor(ink);
             key.setIconTint(ColorStateList.valueOf(ink));
         });
